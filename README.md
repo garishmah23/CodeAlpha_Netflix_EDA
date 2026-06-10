@@ -119,17 +119,24 @@ The analysis results are stored in:
 ```text
 output.txt
 ```
-c:\Users\hp\Pictures\Screenshots\Screenshot 2026-06-10 143530.png
+<img width="1918" height="1017" alt="Screenshot 2026-06-10 143530" src="https://github.com/user-attachments/assets/1bf5da26-0f9c-4bd6-8d8b-de9c59b896bd" />
+
 Generated visualizations:
 
 * movies_vs_tvshows.png
-c:\Users\hp\Pictures\Screenshots\Screenshot 2026-06-10 141911.png
+
+<img width="1918" height="1015" alt="Screenshot 2026-06-10 141911" src="https://github.com/user-attachments/assets/e22da74b-0a3a-42c2-93d7-37dfd1acf737" />
+
 
 * top_countries.png
-c:\Users\hp\Pictures\Screenshots\Screenshot 2026-06-10 141944.png
+
+<img width="1918" height="1017" alt="Screenshot 2026-06-10 141944" src="https://github.com/user-attachments/assets/fa445b09-6dcb-480d-bf9a-c6917195499a" />
+
 
 * ratings_distribution.png
-c:\Users\hp\Pictures\Screenshots\Screenshot 2026-06-10 141923.png
+
+<img width="1918" height="1017" alt="Screenshot 2026-06-10 141923" src="https://github.com/user-attachments/assets/19675733-5cea-4ef2-abc3-d8e237d29962" />
+
 ---
 
 ## 🔍 Key Insights
